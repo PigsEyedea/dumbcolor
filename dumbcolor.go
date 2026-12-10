@@ -18,7 +18,7 @@ var cm = map[string]string{
 
 const reset = "\033[0m"
 
-func DCPrintln(text,color string) error {
+func Println(text,color string) error {
 
 	defer fmt.Print(reset)
 	ansiCode,ok := cm[color]
@@ -31,7 +31,7 @@ func DCPrintln(text,color string) error {
 	return nil	
 }
 
-func DCPrint(text,color string) error {
+func Print(text,color string) error {
 
 	defer fmt.Print(reset)
 	ansiCode,ok := cm[color]
