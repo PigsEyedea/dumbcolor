@@ -4,7 +4,7 @@ Want more colors? DumbColor can't do that.
 
 Want to print green text without having to think? DumbColor has your back comrade.
 
-Dumb color exists because you should not have to initialize a styler type or learn a framework to print green text.
+DumbColor exists because you should not have to initialize a styler type or learn a framework to print green text.
 
 ## Example
 
